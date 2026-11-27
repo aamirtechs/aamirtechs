@@ -33,9 +33,17 @@ Through **[AamirTechs](https://aamirtechs.com/)** I do the same work for other b
 
 <div align="center">
 
-| **30 to 200+** | **10,000+** | **95%+** | **146** | **180+** |
-|:---:|:---:|:---:|:---:|:---:|
-| Team scaled at peak, now about 30, AI-assisted | Daily interactions at peak volume | Quality score held | Verified client reviews (Fiverr 4.9 · Upwork 5.0) | Open-source repositories |
+<table>
+<tr>
+<td align="center" width="20%"><h3>30 to 200+</h3><sub>Support team scaled at its peak, now a lean AI-assisted team of about 30</sub></td>
+<td align="center" width="20%"><h3>10,000+</h3><sub>Daily customer interactions handled at peak volume</sub></td>
+<td align="center" width="20%"><h3>95%+</h3><sub>Quality score held through the scale-up</sub></td>
+<td align="center" width="20%"><h3>146</h3><sub>Verified client reviews across Fiverr and Upwork</sub></td>
+<td align="center" width="20%"><h3>180+</h3><sub>Open-source repositories published here</sub></td>
+</tr>
+</table>
+
+**Rated by clients, in public:** [Fiverr 4.9 from 121 reviews](https://www.fiverr.com/aamirtechs) · [Upwork 5.0 from 25 reviews](https://www.upwork.com/freelancers/~01ebbe0127327d5e9e) · Operating since 2018
 
 </div>
 
