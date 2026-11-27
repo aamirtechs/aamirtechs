@@ -2,7 +2,7 @@
 
 <img src="banner.svg" alt="Amir Hussain, Remote Operations Manager and Founder of AamirTechs" width="100%">
 
-### Remote Operations Manager · Ecommerce Support · SaaS Support · WordPress · Truck Dispatch
+<img src="https://readme-typing-svg.demolab.com?font=Segoe+UI&weight=600&size=21&pause=900&color=D4A72C&center=true&vCenter=true&width=760&lines=Remote+Operations+Manager;Support+Operations+at+Scale;WordPress+and+WooCommerce+Specialist;Builder+of+Zero-Dependency+Open+Source+Tools;Truck+Dispatch+for+Owner-Operators" alt="What Amir Hussain does">
 
 **Operational support for global businesses since 2018**
 
@@ -11,6 +11,7 @@
 [![Upwork](https://img.shields.io/badge/Upwork-5.0%20★%20·%2025%20reviews-14A800?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01ebbe0127327d5e9e)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Amir%20Hussain-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aamirtechs)
 [![Contra](https://img.shields.io/badge/Contra-Hire%20me-0B1F3A?style=for-the-badge&logoColor=white)](https://contra.com/amir_hussain_3e9n90u4)
+[![Profile views](https://komarev.com/ghpvc/?username=aamirtechs&label=Profile%20views&color=0B1F3A&style=for-the-badge)](https://github.com/aamirtechs)
 
 </div>
 
@@ -28,6 +29,39 @@ Through **[AamirTechs](https://aamirtechs.com/)** I do the same work for other b
 
 ---
 
+## Proof, in numbers
+
+<div align="center">
+
+| **30 to 200+** | **10,000+** | **95%+** | **146** | **180+** |
+|:---:|:---:|:---:|:---:|:---:|
+| Team scaled at peak, now about 30, AI-assisted | Daily interactions at peak volume | Quality score held | Verified client reviews (Fiverr 4.9 · Upwork 5.0) | Open-source repositories |
+
+</div>
+
+---
+
+## Featured projects
+
+<div align="center">
+
+<a href="https://github.com/aamirtechs/coldreach"><img src="https://github-readme-stats.vercel.app/api/pin/?username=aamirtechs&repo=coldreach&title_color=D4A72C&text_color=FFFFFF&icon_color=D4A72C&bg_color=0B1F3C&border_color=D4A72C" alt="ColdReach"></a>
+<a href="https://github.com/aamirtechs/beforeyoupaste"><img src="https://github-readme-stats.vercel.app/api/pin/?username=aamirtechs&repo=beforeyoupaste&title_color=D4A72C&text_color=FFFFFF&icon_color=D4A72C&bg_color=0B1F3C&border_color=D4A72C" alt="BeforeYouPaste"></a>
+
+<a href="https://github.com/aamirtechs/loadboard-sentinel"><img src="https://github-readme-stats.vercel.app/api/pin/?username=aamirtechs&repo=loadboard-sentinel&title_color=D4A72C&text_color=FFFFFF&icon_color=D4A72C&bg_color=0B1F3C&border_color=D4A72C" alt="LoadBoard Sentinel"></a>
+<a href="https://github.com/aamirtechs/support-queue-doctor"><img src="https://github-readme-stats.vercel.app/api/pin/?username=aamirtechs&repo=support-queue-doctor&title_color=D4A72C&text_color=FFFFFF&icon_color=D4A72C&bg_color=0B1F3C&border_color=D4A72C" alt="Support Queue Doctor"></a>
+
+</div>
+
+- **[ColdReach](https://github.com/aamirtechs/coldreach)**: cold email outreach platform with lead management, verification, sequences, and a built-in calling workspace. Live at [app.aamirtechs.com](https://app.aamirtechs.com).
+- **[BeforeYouPaste](https://github.com/aamirtechs/beforeyoupaste)**: local-only privacy shield that warns before you paste personal data or secrets into an AI chat. [Live demo](https://aamirtechs.github.io/beforeyoupaste/).
+- **[LoadBoard Sentinel](https://github.com/aamirtechs/loadboard-sentinel)**: open-source carrier-vetting extension with red, amber, and green fraud verdicts, an explainable rule engine, and CSV evidence export.
+- **The Doctor tools**: a family of zero-dependency audit tools for support operations, WordPress, WooCommerce, and trucking, each a Python CLI plus a browser demo. Try [support-queue-doctor](https://aamirtechs.github.io/support-queue-doctor/), [woo-payment-doctor](https://aamirtechs.github.io/woo-payment-doctor/), or [fuel-tax-doctor](https://aamirtechs.github.io/fuel-tax-doctor/). Good first issues are labelled for new contributors.
+- **Products for dispatch**: SAFER USDOT Extractor (FMCSA carrier data for prospecting), Load Board Fraud Lens (read-only fraud checks on load boards), and Dispatch Academy (dispatcher training with graded drills and certificates).
+- **Microsoft Presidio contributor**: I build national ID recognizers for the open-source PII detection framework, with 9 pull requests open upstream, including [Lithuania](https://github.com/data-privacy-stack/presidio/pull/2558).
+
+---
+
 ## Services · [aamirtechs.com/services](https://aamirtechs.com/services/)
 
 | Service | What you get |
@@ -42,46 +76,16 @@ Through **[AamirTechs](https://aamirtechs.com/)** I do the same work for other b
 
 ---
 
-## Proof, in numbers
-
-| | |
-|---|---|
-| **30 to 200+** | Support team scaled at its peak, now a lean AI-assisted team of about 30 |
-| **10,000+** | Daily customer interactions handled at peak volume |
-| **95%+** | Quality score held during the scale-up |
-| **146** | Verified client reviews: 4.9 on Fiverr (121), 5.0 on Upwork (25) |
-| **180+** | Open-source repositories published here |
-| **2018** | Operating since, serving clients worldwide |
-
----
-
-## Products I have built and shipped
-
-- **[ColdReach](https://github.com/aamirtechs/coldreach)**: Cold email outreach platform with lead management, verification, sequences, and a built-in calling workspace. Live at [app.aamirtechs.com](https://app.aamirtechs.com).
-- **SAFER USDOT Extractor**: Chrome extension that pulls FMCSA carrier data for dispatch prospecting, with safety scoring, exports, and a licensing backend.
-- **Load Board Fraud Lens**: Read-only Chrome extension that checks loads against federal carrier records and flags fraud signals for dispatchers.
-- **Dispatch Academy**: Dispatcher training extension with a graded curriculum, broker call role-play simulations, rate math drills, and certificates.
-- **[BeforeYouPaste](https://github.com/aamirtechs/beforeyoupaste)**: Local-only privacy shield that warns before you paste personal data or secrets into an AI chat. [Live demo](https://aamirtechs.github.io/beforeyoupaste/).
-- **[truck-dispatch-toolkit](https://github.com/aamirtechs/truck-dispatch-toolkit)**: Open tools and templates for truck dispatch operations.
-
----
-
-## Open source
-
-- **The Doctor tools**: a family of zero-dependency audit tools for support operations, WordPress, WooCommerce, and trucking. Each ships as a Python CLI plus a browser demo that runs the same checks locally. Start with [support-queue-doctor](https://aamirtechs.github.io/support-queue-doctor/), [woo-payment-doctor](https://aamirtechs.github.io/woo-payment-doctor/), or [fuel-tax-doctor](https://aamirtechs.github.io/fuel-tax-doctor/), and browse the rest on my repositories tab. Good first issues are labelled for new contributors.
-- **Microsoft Presidio contributor**: I build national ID recognizers for the open-source PII detection framework, with 9 pull requests open upstream, including [Lithuania](https://github.com/data-privacy-stack/presidio/pull/2558).
-
----
-
 ## Tools I work in
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,typescript,javascript,wordpress,cloudflare,git,github,linux" alt="Development stack">
+
+</div>
+
 ![Shopify](https://img.shields.io/badge/Shopify-96BF48?style=flat&logo=shopify&logoColor=white)
 ![WooCommerce](https://img.shields.io/badge/WooCommerce-96588A?style=flat&logo=woocommerce&logoColor=white)
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat&logo=wordpress&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat&logo=cloudflare&logoColor=white)
 ![Google Merchant Center](https://img.shields.io/badge/Google%20Merchant%20Center-4285F4?style=flat&logo=google&logoColor=white)
 ![LiveChat](https://img.shields.io/badge/LiveChat-FFD000?style=flat&logoColor=black)
 ![DAT](https://img.shields.io/badge/DAT%20Load%20Board-0B1F3A?style=flat&logoColor=white)
@@ -93,11 +97,11 @@ Through **[AamirTechs](https://aamirtechs.com/)** I do the same work for other b
 
 <div align="center">
 
-![Amir's GitHub stats](https://github-readme-stats.vercel.app/api?username=aamirtechs&show_icons=true&include_all_commits=true&count_private=true&title_color=0B1F3A&icon_color=D4A72C&text_color=333333&bg_color=FFFFFF&border_color=DEE3EC)
+![Amir's GitHub stats](https://github-readme-stats.vercel.app/api?username=aamirtechs&show_icons=true&include_all_commits=true&count_private=true&title_color=D4A72C&icon_color=D4A72C&text_color=FFFFFF&bg_color=0B1F3C&border_color=0B1F3C&ring_color=D4A72C)
 
-![GitHub streak](https://github-readme-streak-stats.herokuapp.com/?user=aamirtechs&theme=vue&hide_border=true)
+![GitHub streak](https://github-readme-streak-stats.herokuapp.com/?user=aamirtechs&background=0B1F3C&stroke=0B1F3C&ring=D4A72C&fire=D4A72C&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=D4A72C&sideLabels=C8D4E4&dates=8FA3BC&hide_border=true)
 
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=aamirtechs&layout=compact&title_color=0B1F3A&text_color=333333&bg_color=FFFFFF&border_color=DEE3EC)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=aamirtechs&layout=compact&title_color=D4A72C&text_color=FFFFFF&bg_color=0B1F3C&border_color=0B1F3C)
 
 </div>
 
@@ -115,5 +119,7 @@ Through **[AamirTechs](https://aamirtechs.com/)** I do the same work for other b
 <div align="center">
 
 **Your operations, handled with care and precision.**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0B1F3C&height=110&section=footer" width="100%" alt="">
 
 </div>
