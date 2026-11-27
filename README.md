@@ -176,12 +176,22 @@ Start with a quick chat and I will point you to the right service.
 
 ## Work with me
 
-- **Hire AamirTechs**: [aamirtechs.com/contact](https://aamirtechs.com/contact/) · replies within one business day
-- **Book a quick call**: [cal.com/amir-hussain-q8d1el/quick-chat](https://cal.com/amir-hussain-q8d1el/quick-chat)
-- **Email**: [reach@aamirtechs.com](mailto:reach@aamirtechs.com)
-- **WhatsApp**: [+92 314 3976456](https://wa.me/923143976456)
-- **Freelance profiles**: [Fiverr](https://www.fiverr.com/aamirtechs) · [Upwork](https://www.upwork.com/freelancers/~01ebbe0127327d5e9e) · [Contra](https://contra.com/amir_hussain_3e9n90u4)
-- **Portfolio**: [aamirtechs.com/portfolio](https://aamirtechs.com/portfolio/)
+<div align="center">
+
+**Have operations, support, or store work piling up? Let's fix it.**
+
+[![Book a quick call](https://img.shields.io/badge/Book%20a%20quick%20call-Cal.com-D4A72C?style=for-the-badge&logo=calendly&logoColor=black)](https://cal.com/amir-hussain-q8d1el/quick-chat)
+[![Email](https://img.shields.io/badge/Email-reach%40aamirtechs.com-0B1F3A?style=for-the-badge&logo=gmail&logoColor=white)](mailto:reach@aamirtechs.com)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-Chat%20now-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/923143976456)
+[![Contact page](https://img.shields.io/badge/Contact-aamirtechs.com-0B1F3A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://aamirtechs.com/contact/)
+
+<sub>Replies within one business day, to every inquiry.</sub>
+
+**Freelance profiles:** [Fiverr](https://www.fiverr.com/aamirtechs) · [Upwork](https://www.upwork.com/freelancers/~01ebbe0127327d5e9e) · [Contra](https://contra.com/amir_hussain_3e9n90u4) · [LinkedIn](https://www.linkedin.com/in/aamirtechs) · **Portfolio:** [aamirtechs.com/portfolio](https://aamirtechs.com/portfolio/)
+
+</div>
+
+---
 
 <div align="center">
 
