@@ -64,15 +64,74 @@ Through **[AamirTechs](https://aamirtechs.com/)** I do the same work for other b
 
 ## Services · [aamirtechs.com/services](https://aamirtechs.com/services/)
 
-| Service | What you get |
-|---|---|
-| **[Operations Management](https://aamirtechs.com/services/operations-management/)** | Fractional and remote operations management for small businesses and startups: customer support operations, team coordination, process improvement, QA, and day-to-day business operations support. |
-| **[E-Commerce Customer Support](https://aamirtechs.com/services/ecommerce-support/)** | Outsourced support operations for online stores: live chat, email and ticket handling, store management, listings, and catalog data care, with 24/7 coverage options. |
-| **[SaaS Support & Help Centers](https://aamirtechs.com/services/saas-support/)** | SaaS customer support workflows plus the documentation behind them: help center setup, knowledge bases, and FAQs that deflect repeat tickets. |
-| **[WordPress Management](https://aamirtechs.com/services/wordpress-management/)** | WordPress maintenance and WooCommerce management: updates, backups, content, products, and store care. White-label maintenance available for agencies. |
-| **[Merchant Center Feed Diagnostics](https://aamirtechs.com/services/merchant-center-diagnostics/)** | Find and fix the Google Merchant Center feed issues hiding your products: disapprovals, misrepresentation suspensions, attribute errors, and sync problems. Diagnose, prioritize, remediate, verify. |
-| **[Catalog Cleanup & Migration](https://aamirtechs.com/services/catalog-migration/)** | Dedupe, normalize, and migrate complex product catalogs between Shopify, WooCommerce, and other platforms without data loss or downtime chaos. |
-| **[Truck Dispatching](https://aamirtechs.com/services/truck-dispatching/)** | Independent truck dispatch for North American owner-operators and small fleets: no forced dispatch, load planning, paperwork, and broker communication. Flat $300 per truck per week, charged only in weeks the truck is dispatched. First week is a paid trial. |
+One accountable partner across operations, support, ecommerce, and dispatch. Every service starts with a written scope and a reply within one business day.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**[Operations Management](https://aamirtechs.com/services/operations-management/)**
+Fractional operations leadership for small businesses and startups.
+<sub>Support operations · team coordination · process improvement · QA systems · day-to-day operations</sub>
+
+</td>
+<td width="50%" valign="top">
+
+**[E-Commerce Customer Support](https://aamirtechs.com/services/ecommerce-support/)**
+Outsourced support operations for online stores, with 24/7 coverage options.
+<sub>Live chat · email and tickets · store management · listings and catalog care</sub>
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+**[SaaS Support & Help Centers](https://aamirtechs.com/services/saas-support/)**
+Support workflows plus the documentation that deflects repeat tickets.
+<sub>Help center setup · knowledge bases · FAQs · ticket workflows</sub>
+
+</td>
+<td valign="top">
+
+**[WordPress Management](https://aamirtechs.com/services/wordpress-management/)**
+WordPress and WooCommerce care, white-label for agencies.
+<sub>Updates and backups · content and products · store care · speed and fixes</sub>
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+**[Merchant Center Feed Diagnostics](https://aamirtechs.com/services/merchant-center-diagnostics/)**
+Find and fix the feed issues hiding your products from Google Shopping.
+<sub>Disapprovals · misrepresentation suspensions · attribute errors · sync problems · diagnose, fix, verify</sub>
+
+</td>
+<td valign="top">
+
+**[Catalog Cleanup & Migration](https://aamirtechs.com/services/catalog-migration/)**
+Dedupe, normalize, and migrate complex catalogs without data loss.
+<sub>Shopify and WooCommerce migrations · SKU cleanup · attribute normalization</sub>
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+**[Truck Dispatching](https://aamirtechs.com/services/truck-dispatching/)**
+Independent dispatch for owner-operators and small fleets, no forced dispatch.
+<sub>Load planning · broker communication · paperwork · flat $300 per truck per week, paid trial first week</sub>
+
+</td>
+<td valign="top">
+
+**Not sure which one fits?**
+Start with a quick chat and I will point you to the right service.
+<sub>[Book a call](https://cal.com/amir-hussain-q8d1el/quick-chat) · [Contact page](https://aamirtechs.com/contact/) · replies within one business day</sub>
+
+</td>
+</tr>
+</table>
 
 ---
 
